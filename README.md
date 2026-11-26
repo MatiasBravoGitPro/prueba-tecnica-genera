@@ -8,3 +8,7 @@
 - Comprobé manualmente la base, el procedimiento, la importación y que una validación posterior detectara las marcaciones como duplicadas.
 - Verificación automatizada: compilación correcta y 29 pruebas xUnit aprobadas.
 - Tiempo invertido: aproximadamente 4 horas, incluyendo familiarizarme con este flujo de trabajo.
+
+## Registro de uso de IA
+
+La conversación de trabajo está disponible en [Conversacion_ChatGPT.pdf](./Conversacion_ChatGPT.pdf).
