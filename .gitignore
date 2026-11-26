@@ -1,0 +1,21 @@
+# Salidas de compilación.
+**/bin/
+**/obj/
+
+# Configuración local que puede contener cadenas de conexión o secretos.
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.example.json
+**/.env
+**/.env.*
+!**/.env.example
+**/*[Ss]ecret*
+**/*[Cc]redential*
+**/*.pfx
+**/*.p12
+**/*.pem
+**/*.key
+
+# Archivos generados/locales.
+/.DS_Store
+/rechazos.csv
